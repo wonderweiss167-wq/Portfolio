@@ -1,0 +1,261 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pierce L. Bernabe | Portfolio</title>
+
+    <style>
+       @import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap");
+
+    
+        :root {
+            --lavender: #efe9fc;
+            --lavender-deep: #d9ccf7;
+            --purple: #5b3fb5;
+            --purple-dark: #3d2a73;
+            --white: #ffffff;
+            --white: #ffffff;
+            --text: #2b1f4d;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 70px;
+        }
+
+        
+        body {
+            margin: 0;
+            font-family: "Poppins", Arial, sans-serif;
+            font-size: 1rem;
+            line-height: 1.7;
+            color: var(--text);
+            background: linear-gradient(180deg, var(--lavender), var(--lavender-deep));
+            background-attachment: fixed;
+        }
+
+        h1, h2, h3 {
+            color: var(--purple-dark);
+            line-height: 1.2;
+        }
+
+        a {
+            color: var(--purple);
+            font-weight: 500;
+        }
+
+        header {
+            background-color: var(--purple-dark);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 18px;
+        }
+
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 600;
+            padding-bottom: 3px;
+            border-bottom: 3px solid transparent;
+        }
+
+        nav a:hover {
+            color: var(--white);
+            border-bottom-color: var(--white);
+        }
+
+       
+        main {
+            padding: 30px 15px;
+        }
+
+        section {
+            max-width: 850px;
+            margin: 0 auto 30px auto;
+            padding: 35px;
+            background-color: var(--white);
+            border: 3px solid var(--purple);
+            border-radius: 18px;
+            box-shadow: 8px 8px 0 var(--white);
+        }
+
+        
+        #home {
+            text-align: center;
+        }
+
+        #home img {
+            width: 190px;
+            height: 190px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 6px solid var(--white);
+            outline: 4px solid var(--purple);
+        }
+
+        #home h1 {
+            font-size: 2.4rem;
+            margin: 20px 0 5px 0;
+        }
+
+        #home p:first-of-type {
+            font-weight: 600;
+            color: var(--purple);
+            margin-top: 0;
+        }
+
+        blockquote {
+            max-width: 520px;
+            margin: 25px auto 0 auto;
+            padding: 15px 20px;
+            background-color: var(--lavender);
+            border-left: 6px solid var(--white);
+            border-radius: 8px;
+            font-style: italic;
+            text-align: left;
+        }
+
+        /* ABOUT ME */
+        #about h2 {
+            font-size: 2rem;
+            margin-top: 0;
+            padding-bottom: 10px;
+            border-bottom: 4px solid var(--white);
+        }
+
+        #about h3 {
+            margin: 25px 0 8px 0;
+            color: var(--purple);
+        }
+
+        #about ul {
+            margin: 0;
+            padding-left: 22px;
+        }
+
+        #about li {
+            padding: 3px 0;
+        }
+
+        /* CONTACT */
+        #contact {
+            background-color: var(--purple-dark);
+            color: var(--white);
+            text-align: center;
+        }
+
+        #contact h2 {
+            color: var(--white);
+            margin-top: 0;
+        }
+
+        #contact a {
+            color: var(--white);
+        }
+
+        @media (max-width: 700px) {
+            nav {
+                gap: 18px;
+                padding: 14px;
+                flex-wrap: wrap;
+            }
+
+            main {
+                padding: 20px 12px;
+            }
+
+            section {
+                padding: 22px;
+                box-shadow: 5px 5px 0 var(--white);
+            }
+
+            #home img {
+                width: 150px;
+                height: 150px;
+            }
+
+            #home h1 {
+                font-size: 1.8rem;
+            }
+
+            #about h2 {
+                font-size: 1.6rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About Me</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home">
+            <img src="Pierce_L__Bernabe.png" alt="profile.png">
+            <h1>Pierce L. Bernabe</h1>
+            <p>BSCS, 1st Year</p>
+            <p>
+                Hello, I am Pierce Bernabe and I am 18 years old.
+                I like to get along with everyone and I am easy to be with.
+            </p>
+            <blockquote>
+                "Everything comes in its own time. Everything comes when you are ripe."
+            </blockquote>
+        </section>
+
+        <section id="about">
+            <h2>About Me</h2>
+
+            <h3>Personal Information</h3>
+            <ul>
+                <li>Age: 18</li>
+                <li>Birthday: August 3, 2008</li>
+                <li>Address: Birmingham Village, Pulo, Cabuyao, Laguna</li>
+                <li>Email Address: <a href="mailto:bernabepierce03@gmail.com">bernabepierce03@gmail.com</a></li>
+            </ul>
+
+            <h3>Educational Background</h3>
+            <ul>
+                <li>College: Pamantasan ng Cabuyao, BSCS (2026 to present)</li>
+                <li>Senior High School: Our Lady of Fatima, STEM graduate</li>
+            </ul>
+
+            <h3>Hobbies and Interests</h3>
+            <ul>
+                <li>Playing online games</li>
+            </ul>
+
+            <h3>Skills or Talents</h3>
+            <ul>
+                <li>None im still finding it</li>
+                <li>Little bit of singing</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Email: <a href="mailto:bernabepierce03@gmail.com">bernabepierce03@gmail.com</a></p>
+        </section>
+
+    </main>
+
+</body>
+</html>
